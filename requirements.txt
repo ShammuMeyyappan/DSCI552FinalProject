@@ -1,4 +1,8 @@
+os
+glob
 numpy
 pandas
 matplotlib
+cv2
+keras
 scikit-learn
